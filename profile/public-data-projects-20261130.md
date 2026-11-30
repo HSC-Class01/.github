@@ -2,7 +2,7 @@
 
 확인 기준: 한국시간 2026-11-30 00:00–24:00에 생성된 HSC-Class01 저장소.
 
-신규 저장소 21개 중 16개는 커밋에 연결된 학생 계정을 확인해 한국어·영어 표의 해당 작성자 행에 연결했습니다. 교수자와 자동화 도구의 커밋은 학생 작성자 판단에서 제외했습니다. 5개는 커밋이 없는 빈 저장소여서 표 하단의 작성자 미확인 행에 따로 표시했습니다.
+신규 저장소 21개 중 20개를 작성자별로 한국어·영어 표에 연결했습니다. 17개는 커밋에 연결된 학생 계정을 확인했고, 커밋이 없는 3개는 제공된 작성자 확인 정보로 연결했습니다. 교수자와 자동화 도구의 커밋은 학생 작성자 판단에서 제외했습니다. KYR_- 1개는 작성자 미확인 상태로 표 하단에 남겼습니다.
 
 데이터·주제 표시는 README와 저장소의 실제 파일 내용을 짧게 요약한 것입니다. 데이터 수집이나 분석 완료를 뜻하지 않습니다. 빈 저장소의 주제는 저장소명에서 확인할 수 있는 범위로만 표시했습니다.
 
@@ -26,16 +26,16 @@
 | [@yg01546](https://github.com/yg01546) | [YG_recycling-ai-agent](https://github.com/HSC-Class01/YG_recycling-ai-agent) | 생활쓰레기 · 분리배출 정보 | [Dashboard](https://hsc-class01.github.io/YG_recycling-ai-agent/) | [계정 연결 커밋](https://github.com/HSC-Class01/YG_recycling-ai-agent/commit/f1e22c935c41f01684ef4026fbf09a36103c226e) |
 | [@yoochang07](https://github.com/yoochang07) | [Yc_aiagent](https://github.com/HSC-Class01/Yc_aiagent) | 고령인구 · 의료기관·병상 | 미등록 | [계정 연결 커밋](https://github.com/HSC-Class01/Yc_aiagent/commit/646a003d20ac22e822df76b44f9ece61baa65b37) |
 | [@yoouunaa-bit](https://github.com/yoouunaa-bit) | [LYA_Comparative-Analysis-of-Nursing-Workforce-and-Healthcare-Resources-by-Country-](https://github.com/HSC-Class01/LYA_Comparative-Analysis-of-Nursing-Workforce-and-Healthcare-Resources-by-Country-) | OECD 의료인력 · 의료자원 | 미등록 | [계정 연결 커밋](https://github.com/HSC-Class01/LYA_Comparative-Analysis-of-Nursing-Workforce-and-Healthcare-Resources-by-Country-/commit/357e69c4be52212b2f87ec52498b8530f8485ec3) |
+| [@seinlim0210-boop](https://github.com/seinlim0210-boop) | [LSI_oecd-healthcare-data-agent](https://github.com/HSC-Class01/LSI_oecd-healthcare-data-agent) | OECD 의료자원 · 건강 결과 | [Dashboard](https://hsc-class01.github.io/LSI_oecd-healthcare-data-agent/) | [계정 연결 커밋](https://github.com/HSC-Class01/LSI_oecd-healthcare-data-agent/commit/740c4227e2085c1babaa2840c9e5b1831a1db23f) · 제공된 작성자 정보 일치 |
+| [@baewj03-ui](https://github.com/baewj03-ui) | [BWJ_Emergency-Health-Ai-agent-with-climate-Infectious](https://github.com/HSC-Class01/BWJ_Emergency-Health-Ai-agent-with-climate-Infectious) | 기후·감염병·응급보건 | 미등록 | 제공된 작성자 확인 정보 (2026-11-30) |
+| [@k26723215-web](https://github.com/k26723215-web) | [KTW_prediction-of-regional-emergency-and-essential-healthcare](https://github.com/HSC-Class01/KTW_prediction-of-regional-emergency-and-essential-healthcare) | 지역 응급·필수의료 | 미등록 | 제공된 작성자 정보 · [기존 프로젝트 계정 확인](https://github.com/HSC-Class01/KTW-POSCODX/commit/d12a9f09868063954e9462fd2a6052c8b4aa3ff6) |
+| [@emishyeon-oss](https://github.com/emishyeon-oss) | [khj_Income-level](https://github.com/HSC-Class01/khj_Income-level) | 소득 수준 | 미등록 | 제공된 작성자 확인 정보 (2026-11-30) |
 
 ## 작성자 확인이 필요한 빈 저장소
 
 | 저장소 | 생성 시각 (한국시간) | 상태 |
 | --- | --- | --- |
-| [LSI_oecd-healthcare-data-agent](https://github.com/HSC-Class01/LSI_oecd-healthcare-data-agent) | 2026-11-30 09:36 | 커밋 없음 · 작성자 미확인 |
-| [KTW_prediction-of-regional-emergency-and-essential-healthcare](https://github.com/HSC-Class01/KTW_prediction-of-regional-emergency-and-essential-healthcare) | 2026-11-30 09:58 | 커밋 없음 · 작성자 미확인 |
 | [KYR_-](https://github.com/HSC-Class01/KYR_-) | 2026-11-30 10:00 | 커밋 없음 · 작성자 미확인 |
-| [BWJ_Emergency-Health-Ai-agent-with-climate-Infectious](https://github.com/HSC-Class01/BWJ_Emergency-Health-Ai-agent-with-climate-Infectious) | 2026-11-30 10:01 | 커밋 없음 · 작성자 미확인 |
-| [khj_Income-level](https://github.com/HSC-Class01/khj_Income-level) | 2026-11-30 10:03 | 커밋 없음 · 작성자 미확인 |
 
 ## 대시보드 주소 확인 근거
 
@@ -45,6 +45,16 @@ GitHub Pages 설정과 성공한 워크플로 실행 기록을 확인했습니�
 - [YG_recycling-ai-agent](https://hsc-class01.github.io/YG_recycling-ai-agent/): Pages 설정 · 성공한 pages build and deployment 기록
 - [khm_AI-Data-Center-Energy](https://hsc-class01.github.io/khm_AI-Data-Center-Energy/): README · Pages 설정 · 성공한 배포 기록
 - [KYJ_GlobalHealthcareDisparities](https://hsc-class01.github.io/KYJ_GlobalHealthcareDisparities/): README · Pages 설정 · 성공한 배포 기록
+
+- [LSI_oecd-healthcare-data-agent](https://hsc-class01.github.io/LSI_oecd-healthcare-data-agent/): Pages 설정 · [성공한 Pages 배포 기록](https://github.com/HSC-Class01/LSI_oecd-healthcare-data-agent/actions/runs/46336294125)
+
+## 제공된 작성자 정보 반영
+
+- LSI, BWJ, KTW, khj 저장소를 해당 학생 행에 연결하고, 별도의 작성자 미확인 행은 제거했습니다.
+- 동일 작성자의 기업 프로젝트가 두 개인 seinlim0210-boop 계정은 두 행에서 같은 공공 데이터 프로젝트를 열 수 있습니다.
+- PHJ_Mental-health-and-Depression-analysis → gkwjd0711-blip 연결은 기존 정보와 일치함을 확인했습니다.
+- KTW 작성자는 기존 프로젝트의 계정 기록을 대조하여 k26723215-web로 표시했습니다. 공개 표에는 이메일 주소를 기재하지 않았습니다.
+- 아직 커밋이 없는 저장소도 작성자가 확인된 경우에는 연결했습니다. 이 연결은 데이터 수집·분석·배포 완료를 의미하지 않습니다.
 
 ## 표 크기 조정
 
