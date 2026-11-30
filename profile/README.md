@@ -191,6 +191,9 @@ HSC-Class01은 기업과 산업에 관한 데이터를 분석하고 프로젝트
     </tr>
     
     
+    <tr>
+      <td align="center"><small>미확인</small></td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td><small>전국 도시정비사업<br><sub>재개발·재건축·주거환경개선</sub></small></td><td align="center"><small><a href="https://github.com/HSC-Class01/LJY_citymaintenance" title="공공 데이터 저장소 열기 · LJY_citymaintenance"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="공공 데이터 저장소 열기 · LJY_citymaintenance" width="24" height="24"></a></small></td><td align="center"><small><a href="https://hsc-class01.github.io/LJY_citymaintenance/" title="공공 데이터 대시보드 열기 · LJY_citymaintenance"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="공공 데이터 대시보드 열기 · LJY_citymaintenance" width="24" height="24"></a></small></td><td>&nbsp;</td><td>&nbsp;</td>
+    </tr>
   </tbody>
 </table>
 
@@ -403,6 +406,9 @@ In the **Portfolio** column, the **code folder** badge opens the source reposito
     </tr>
     
     
+    <tr>
+      <td align="center"><small>Unconfirmed</small></td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td><small>Nationwide urban renewal<br><sub>Redevelopment · Reconstruction</sub></small></td><td align="center"><small><a href="https://github.com/HSC-Class01/LJY_citymaintenance" title="Open public data repository · LJY_citymaintenance"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="Open public data repository · LJY_citymaintenance" width="24" height="24"></a></small></td><td align="center"><small><a href="https://hsc-class01.github.io/LJY_citymaintenance/" title="Open public data dashboard · LJY_citymaintenance"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="Open public data dashboard · LJY_citymaintenance" width="24" height="24"></a></small></td><td>&nbsp;</td><td>&nbsp;</td>
+    </tr>
   </tbody>
 </table>
 
