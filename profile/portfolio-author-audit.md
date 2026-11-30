@@ -2,7 +2,9 @@
 
 확인일: 2026-11-23 (한국시간)
 
-학생 21명의 포트폴리오 코드 저장소 22개를 계정별로 확인했습니다. 같은 작성자의 기업 프로젝트가 둘 이상이면 각 프로젝트 행의 연결 대상에 동일한 포트폴리오를 포함했습니다. 이시형 계정의 두 코드 저장소도 모두 연결 대상으로 포함하고, 배지의 설명에 저장소명을 넣었습니다.
+최근 반영일: 2026-11-30 · 제공된 세 학생의 작성자·링크 정보 반영
+
+학생 22명의 포트폴리오 코드 저장소 23개를 계정별로 확인했습니다. 같은 작성자의 기업 프로젝트가 둘 이상이면 각 프로젝트 행의 연결 대상에 동일한 포트폴리오를 포함했습니다. 이시형 계정의 두 코드 저장소도 모두 연결 대상으로 포함하고, 배지의 설명에 저장소명을 넣었습니다.
 
 ## 확인 기준
 
@@ -36,6 +38,7 @@
 | [@yg01546](https://github.com/yg01546) | [youngjin_portfolio](https://github.com/HSC-Class01/youngjin_portfolio) | [YG-sk-hynix](https://github.com/HSC-Class01/YG-sk-hynix) | [포트폴리오 커밋](https://github.com/HSC-Class01/youngjin_portfolio/commit/98f1743745c3411546ad0c1a18afc6317f43672a) · [프로젝트 커밋](https://github.com/HSC-Class01/YG-sk-hynix/commit/142cebc69c2ef77e6812615bb744d28946dcd11c) |
 | [@yoochang07](https://github.com/yoochang07) | [Yc_portfolio](https://github.com/HSC-Class01/Yc_portfolio) | [Yc_samik](https://github.com/HSC-Class01/Yc_samik) | [포트폴리오 커밋](https://github.com/HSC-Class01/Yc_portfolio/commit/8dfe7b9c9bd31597e8c88dc6ab519365ecada52a) · [프로젝트 커밋](https://github.com/HSC-Class01/Yc_samik/commit/a9abdd2d4800a09393cff31aa4362c3ace4181a8) |
 | [@yoouunaa-bit](https://github.com/yoouunaa-bit) | [LYA_portfolio](https://github.com/HSC-Class01/LYA_portfolio) | [LYA-NAVER](https://github.com/HSC-Class01/LYA-NAVER) | [포트폴리오 커밋](https://github.com/HSC-Class01/LYA_portfolio/commit/9bf427b73d85fc6212ece3e9a1669de9f9669a48) · [프로젝트 커밋](https://github.com/HSC-Class01/LYA-NAVER/commit/92b248314a4096df7ea42b2bdebb9c32f1f77053) |
+| [@jhyunow24-hub](https://github.com/jhyunow24-hub) | [JH_portfolio](https://github.com/HSC-Class01/JH_portfolio) | [JH_SKhynix](https://github.com/HSC-Class01/JH_SKhynix) | 제공된 작성자 확인 정보 (2026-11-30) |
 
 ## 기존 분류 수정
 
@@ -59,7 +62,7 @@
 
 이외에 커밋이 없는 비공개 포트폴리오 2개도 연결을 보류했습니다.
 
-JH_portfolio의 커밋 작성자는 GitHub 계정에 연결되지 않은 `FactChat Code`와 `BAZE`입니다. 본문에 JH_SKhynix 프로젝트 링크가 있으나, 계정까지 확정할 근거는 아직 부족하므로 포트폴리오 배지는 연결하지 않았습니다.
+확인 완료 (2026-11-30): 제공된 작성자 확인 정보에 따라 JH_portfolio를 @jhyunow24-hub의 포트폴리오로 등록하고, JH_SKhynix 행에 코드 저장소와 공개 사이트 링크를 연결했습니다.
 
 기업 프로젝트 중 sy_apple, jy_lgelectronic, SI_alteogen, BWJ_LGElectronic, PSY_skylabs는 커밋이 없어 작성자 미확인을 유지했습니다. lbn-starbucks와 TG_hyundai는 조회가 404로 반환되었습니다. 404만으로 삭제 여부나 비공개 여부를 단정하지 않았습니다.
 
@@ -67,7 +70,7 @@ JH_portfolio의 커밋 작성자는 GitHub 계정에 연결되지 않은 `FactCh
 
 확인일: 2026-11-23 (한국시간)
 
-학생 17명의 포트폴리오 저장소 18개에 등록된 사이트 주소를 확인했습니다. 주소의 근거는 각 GitHub 저장소 About의 Homepage 값입니다. 같은 계정의 두 저장소가 같은 사이트를 가리키는 경우 사이트 배지는 한 번만 표시합니다. 추적용 utm_ 매개변수는 링크에서 제외했습니다.
+학생 18명의 포트폴리오 저장소 19개에 등록된 사이트 주소를 확인했습니다. 주소의 근거는 각 GitHub 저장소 About의 Homepage 값입니다. 같은 계정의 두 저장소가 같은 사이트를 가리키는 경우 사이트 배지는 한 번만 표시합니다. 추적용 utm_ 매개변수는 링크에서 제외했습니다.
 
 | GitHub 계정 | 포트폴리오 코드 저장소 | 등록된 Vercel 사이트 |
 | --- | --- | --- |
@@ -88,15 +91,26 @@ JH_portfolio의 커밋 작성자는 GitHub 계정에 연결되지 않은 `FactCh
 | [@yg01546](https://github.com/yg01546) | [youngjin_portfolio](https://github.com/HSC-Class01/youngjin_portfolio) | [youngjin-portfolio.vercel.app](https://youngjin-portfolio.vercel.app/) |
 | [@yoochang07](https://github.com/yoochang07) | [Yc_portfolio](https://github.com/HSC-Class01/Yc_portfolio) | [ycportfolio.vercel.app](https://ycportfolio.vercel.app/) |
 | [@yoouunaa-bit](https://github.com/yoouunaa-bit) | [LYA_portfolio](https://github.com/HSC-Class01/LYA_portfolio) | [lyaportfolio-vert.vercel.app](https://lyaportfolio-vert.vercel.app/) |
+| [@jhyunow24-hub](https://github.com/jhyunow24-hub) | [JH_portfolio](https://github.com/HSC-Class01/JH_portfolio) | [jh-portfolio-navy.vercel.app](https://jh-portfolio-navy.vercel.app/) |
 
 ### 사이트 주소 확인이 필요한 저장소
 
 | 포트폴리오 코드 저장소 | GitHub 계정 | 확인 결과 |
 | --- | --- | --- |
 | [dy_portfolio](https://github.com/HSC-Class01/dy_portfolio) | @doyeon0225 | Vercel 계정 관리 화면 주소가 등록되어 있음. 공개 포트폴리오 사이트 주소 확인 필요 |
-| [HAJEONG_portfolio](https://github.com/HSC-Class01/HAJEONG_portfolio) | @gkwjd0711-blip | Vercel 계정 관리 화면 주소가 등록되어 있음. 공개 포트폴리오 사이트 주소 확인 필요 |
+| [HAJEONG_portfolio](https://github.com/HSC-Class01/HAJEONG_portfolio) | @gkwjd0711-blip | 제공된 관리 화면 주소를 Vercel 관리 링크로 표시. 공개 포트폴리오 사이트 주소는 확인 필요 |
 | [PSY_portfolio](https://github.com/HSC-Class01/PSY_portfolio) | @sangyun04 | 포트폴리오 사이트 주소가 등록되어 있지 않음 |
 | [SH_portfolio](https://github.com/HSC-Class01/SH_portfolio) | @jangseohyeon1 | 포트폴리오 사이트 주소가 등록되어 있지 않음 |
+
+### Vercel 관리 링크
+
+2026-11-30 제공된 관리 화면 주소는 공개 포트폴리오 사이트와 구분하여 표시했습니다.
+
+| GitHub 계정 | 포트폴리오 코드 저장소 | Vercel 관리 화면 |
+| --- | --- | --- |
+| [@gkwjd0711-blip](https://github.com/gkwjd0711-blip) | [HAJEONG_portfolio](https://github.com/HSC-Class01/HAJEONG_portfolio) | [Vercel 관리](https://vercel.com/gkwjd0711-7120) |
+
+@elwlrma486-design의 khm_portfolio 코드 저장소와 https://khm-portfolio-two.vercel.app/ 사이트 연결은 제공된 정보와 일치함을 확인했습니다.
 
 ## 수업 목표 작성자 포트폴리오
 
