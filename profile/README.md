@@ -49,9 +49,9 @@ HSC-Class01은 기업과 산업에 관한 데이터를 분석하고 프로젝트
       <td width="150"><small>LG에너지솔루션</small></td>
       <td align="center"><small><a href="https://github.com/HSC-Class01/JY_LGES" title="Repository 열기"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="Repository 열기" width="24" height="24"></a></small></td>
       <td align="center"><small><a href="https://hsc-class01.github.io/JY_LGES/" title="Dashboard 열기"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="Dashboard 열기" width="24" height="24"></a></small></td>
-      <td rowspan="4" width="150" title="전국 도시정비사업"><small><small>도시정비사업</small></small></td>
-      <td rowspan="4" align="center"><small><a href="https://github.com/HSC-Class01/LJY_citymaintenance" title="공공 데이터 저장소 열기 · LJY_citymaintenance"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="공공 데이터 저장소 열기 · LJY_citymaintenance" width="24" height="24"></a></small></td>
-      <td rowspan="4" align="center"><small><a href="https://hsc-class01.github.io/LJY_citymaintenance/" title="공공 데이터 대시보드 열기 · LJY_citymaintenance"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="공공 데이터 대시보드 열기 · LJY_citymaintenance" width="24" height="24"></a></small></td>
+      <td width="150" title="전국 도시정비사업"><small><small>도시정비사업</small></small></td>
+      <td align="center"><small><a href="https://github.com/HSC-Class01/LJY_citymaintenance" title="공공 데이터 저장소 열기 · LJY_citymaintenance"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="공공 데이터 저장소 열기 · LJY_citymaintenance" width="24" height="24"></a></small></td>
+      <td align="center"><small><a href="https://hsc-class01.github.io/LJY_citymaintenance/" title="공공 데이터 대시보드 열기 · LJY_citymaintenance"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="공공 데이터 대시보드 열기 · LJY_citymaintenance" width="24" height="24"></a></small></td>
       <td rowspan="4" align="center"><small><a href="https://github.com/HSC-Class01/jeeyoun_portfolio" title="포트폴리오 코드 저장소 열기 · jeeyoun_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/portfolio-code-01.svg" alt="포트폴리오 코드 저장소 열기 · jeeyoun_portfolio" width="24" height="24"></a> <a href="https://jinawinwin.vercel.app/" title="포트폴리오 사이트 열기"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/portfolio-site-02.svg" alt="포트폴리오 사이트 열기" width="24" height="24"></a></small></td>
       <td rowspan="4"><small><a href="https://www.linkedin.com/in/jinawinwin/">LinkedIn</a></small></td>
     </tr>
@@ -59,16 +59,25 @@ HSC-Class01은 기업과 산업에 관한 데이터를 분석하고 프로젝트
       <td width="150"><small>LG전자</small></td>
       <td align="center"><small><a href="https://github.com/HSC-Class01/JY_LGE" title="Repository 열기"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="Repository 열기" width="24" height="24"></a></small></td>
       <td align="center"><small><a href="https://hsc-class01.github.io/JY_LGE/" title="Dashboard 열기"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="Dashboard 열기" width="24" height="24"></a></small></td>
+      <td width="150" title="WHO 영유아 보건 데이터"><small><small>WHO 영유아 보건</small></small></td>
+      <td align="center"><small><a href="https://github.com/HSC-Class01/Jeeyoun_WHO" title="공공 데이터 저장소 열기 · Jeeyoun_WHO"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="공공 데이터 저장소 열기 · Jeeyoun_WHO" width="24" height="24"></a></small></td>
+      <td align="center"><small><a href="https://hsc-class01.github.io/Jeeyoun_WHO/" title="공공 데이터 대시보드 열기 · Jeeyoun_WHO"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="공공 데이터 대시보드 열기 · Jeeyoun_WHO" width="24" height="24"></a></small></td>
     </tr>
     <tr>
       <td width="150"><small>삼성SDI</small></td>
       <td align="center"><small><a href="https://github.com/HSC-Class01/JY_SamsungSDI" title="Repository 열기"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="Repository 열기" width="24" height="24"></a></small></td>
       <td align="center"><small><a href="https://hsc-class01.github.io/JY_SamsungSDI/" title="Dashboard 열기"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="Dashboard 열기" width="24" height="24"></a></small></td>
+      <td width="150">&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td width="150"><small>SK이노베이션</small></td>
       <td align="center"><small><a href="https://github.com/HSC-Class01/JY_SKinno" title="Repository 열기"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="Repository 열기" width="24" height="24"></a></small></td>
       <td align="center"><small><a href="https://hsc-class01.github.io/JY_SKinno/" title="Dashboard 열기"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="Dashboard 열기" width="24" height="24"></a></small></td>
+      <td width="150">&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td align="center"><small><a href="https://github.com/oosudz02-creator" title="@oosudz02-creator"><img src="https://wsrv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F331575259%3Fv%3D4&amp;w=96&amp;h=96&amp;fit=cover&amp;mask=circle&amp;output=png" alt="@oosudz02-creator" width="28" height="28"></a></small></td><td width="150"><small>SK하이닉스</small></td><td align="center"><small><a href="https://github.com/HSC-Class01/HW_SKhynix" title="Repository 열기"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="Repository 열기" width="24" height="24"></a></small></td><td align="center"><small><a href="https://HSC-Class01.github.io/HW_SKhynix/" title="Dashboard 열기"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="Dashboard 열기" width="24" height="24"></a></small></td><td width="150">&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td align="center"><small><a href="https://github.com/HSC-Class01/HW_portfolio" title="포트폴리오 코드 저장소 열기 · HW_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/portfolio-code-01.svg" alt="포트폴리오 코드 저장소 열기 · HW_portfolio" width="24" height="24"></a> <a href="https://hw-portfolio-sand.vercel.app/" title="포트폴리오 사이트 열기 · HW_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/portfolio-site-02.svg" alt="포트폴리오 사이트 열기 · HW_portfolio" width="24" height="24"></a></small></td><td>&nbsp;</td>
@@ -262,9 +271,9 @@ In the **Portfolio** column, the **code folder** badge opens the source reposito
       <td width="150"><small>LG Energy Solution</small></td>
       <td align="center"><small><a href="https://github.com/HSC-Class01/JY_LGES" title="Open repository"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="Open repository" width="24" height="24"></a></small></td>
       <td align="center"><small><a href="https://hsc-class01.github.io/JY_LGES/" title="Open dashboard"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="Open dashboard" width="24" height="24"></a></small></td>
-      <td rowspan="4" width="150" title="Nationwide urban renewal · Redevelopment · Reconstruction"><small><small>Urban renewal</small></small></td>
-      <td rowspan="4" align="center"><small><a href="https://github.com/HSC-Class01/LJY_citymaintenance" title="Open public data repository · LJY_citymaintenance"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="Open public data repository · LJY_citymaintenance" width="24" height="24"></a></small></td>
-      <td rowspan="4" align="center"><small><a href="https://hsc-class01.github.io/LJY_citymaintenance/" title="Open public data dashboard · LJY_citymaintenance"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="Open public data dashboard · LJY_citymaintenance" width="24" height="24"></a></small></td>
+      <td width="150" title="Nationwide urban renewal · Redevelopment · Reconstruction"><small><small>Urban renewal</small></small></td>
+      <td align="center"><small><a href="https://github.com/HSC-Class01/LJY_citymaintenance" title="Open public data repository · LJY_citymaintenance"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="Open public data repository · LJY_citymaintenance" width="24" height="24"></a></small></td>
+      <td align="center"><small><a href="https://hsc-class01.github.io/LJY_citymaintenance/" title="Open public data dashboard · LJY_citymaintenance"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="Open public data dashboard · LJY_citymaintenance" width="24" height="24"></a></small></td>
       <td rowspan="4" align="center"><small><a href="https://github.com/HSC-Class01/jeeyoun_portfolio" title="Open portfolio code repository · jeeyoun_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/portfolio-code-01.svg" alt="Open portfolio code repository · jeeyoun_portfolio" width="24" height="24"></a> <a href="https://jinawinwin.vercel.app/" title="Open portfolio website"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/portfolio-site-02.svg" alt="Open portfolio website" width="24" height="24"></a></small></td>
       <td rowspan="4"><small><a href="https://www.linkedin.com/in/jinawinwin/">LinkedIn</a></small></td>
     </tr>
@@ -272,16 +281,25 @@ In the **Portfolio** column, the **code folder** badge opens the source reposito
       <td width="150"><small>LG Electronics</small></td>
       <td align="center"><small><a href="https://github.com/HSC-Class01/JY_LGE" title="Open repository"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="Open repository" width="24" height="24"></a></small></td>
       <td align="center"><small><a href="https://hsc-class01.github.io/JY_LGE/" title="Open dashboard"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="Open dashboard" width="24" height="24"></a></small></td>
+      <td width="150" title="WHO child health data"><small><small>WHO Child Health</small></small></td>
+      <td align="center"><small><a href="https://github.com/HSC-Class01/Jeeyoun_WHO" title="Open public data repository · Jeeyoun_WHO"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="Open public data repository · Jeeyoun_WHO" width="24" height="24"></a></small></td>
+      <td align="center"><small><a href="https://hsc-class01.github.io/Jeeyoun_WHO/" title="Open public data dashboard · Jeeyoun_WHO"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="Open public data dashboard · Jeeyoun_WHO" width="24" height="24"></a></small></td>
     </tr>
     <tr>
       <td width="150"><small>Samsung SDI</small></td>
       <td align="center"><small><a href="https://github.com/HSC-Class01/JY_SamsungSDI" title="Open repository"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="Open repository" width="24" height="24"></a></small></td>
       <td align="center"><small><a href="https://hsc-class01.github.io/JY_SamsungSDI/" title="Open dashboard"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="Open dashboard" width="24" height="24"></a></small></td>
+      <td width="150">&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td width="150"><small>SK Innovation</small></td>
       <td align="center"><small><a href="https://github.com/HSC-Class01/JY_SKinno" title="Open repository"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="Open repository" width="24" height="24"></a></small></td>
       <td align="center"><small><a href="https://hsc-class01.github.io/JY_SKinno/" title="Open dashboard"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="Open dashboard" width="24" height="24"></a></small></td>
+      <td width="150">&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td align="center"><small><a href="https://github.com/oosudz02-creator" title="@oosudz02-creator"><img src="https://wsrv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F331575259%3Fv%3D4&amp;w=96&amp;h=96&amp;fit=cover&amp;mask=circle&amp;output=png" alt="@oosudz02-creator" width="28" height="28"></a></small></td><td width="150"><small>SK hynix</small></td><td align="center"><small><a href="https://github.com/HSC-Class01/HW_SKhynix" title="Open repository"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="Open repository" width="24" height="24"></a></small></td><td align="center"><small><a href="https://HSC-Class01.github.io/HW_SKhynix/" title="Open dashboard"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="Open dashboard" width="24" height="24"></a></small></td><td width="150">&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td align="center"><small><a href="https://github.com/HSC-Class01/HW_portfolio" title="Open portfolio code repository · HW_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/portfolio-code-01.svg" alt="Open portfolio code repository · HW_portfolio" width="24" height="24"></a> <a href="https://hw-portfolio-sand.vercel.app/" title="Open portfolio website · HW_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/portfolio-site-02.svg" alt="Open portfolio website · HW_portfolio" width="24" height="24"></a></small></td><td>&nbsp;</td>
