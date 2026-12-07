@@ -67,9 +67,9 @@ HSC-Class01은 기업과 산업에 관한 데이터를 분석하고 프로젝트
       <td width="150"><small>삼성SDI</small></td>
       <td align="center"><small><a href="https://github.com/HSC-Class01/JY_SamsungSDI" title="Repository 열기"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="Repository 열기" width="24" height="24"></a></small></td>
       <td align="center"><small><a href="https://hsc-class01.github.io/JY_SamsungSDI/" title="Dashboard 열기"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="Dashboard 열기" width="24" height="24"></a></small></td>
-      <td width="150">&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
+      <td width="150" title="한국 응급의료 현황 · NEDIS / 국립중앙의료원"><small><small>응급의료 현황</small></small></td>
+      <td align="center"><small><a href="https://github.com/HSC-Class01/LJY_emedis" title="공공 데이터 저장소 열기 · LJY_emedis"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="공공 데이터 저장소 열기 · LJY_emedis" width="24" height="24"></a></small></td>
+      <td align="center"><small><a href="https://hsc-class01.github.io/LJY_emedis/" title="공공 데이터 대시보드 열기 · LJY_emedis"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="공공 데이터 대시보드 열기 · LJY_emedis" width="24" height="24"></a></small></td>
     </tr>
     <tr>
       <td width="150"><small>SK이노베이션</small></td>
@@ -292,9 +292,9 @@ In the **Portfolio** column, the **code folder** badge opens the source reposito
       <td width="150"><small>Samsung SDI</small></td>
       <td align="center"><small><a href="https://github.com/HSC-Class01/JY_SamsungSDI" title="Open repository"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="Open repository" width="24" height="24"></a></small></td>
       <td align="center"><small><a href="https://hsc-class01.github.io/JY_SamsungSDI/" title="Open dashboard"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="Open dashboard" width="24" height="24"></a></small></td>
-      <td width="150">&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
+      <td width="150" title="Korea emergency medical services · NEDIS / NEMC"><small><small>Emergency care</small></small></td>
+      <td align="center"><small><a href="https://github.com/HSC-Class01/LJY_emedis" title="Open public data repository · LJY_emedis"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="Open public data repository · LJY_emedis" width="24" height="24"></a></small></td>
+      <td align="center"><small><a href="https://hsc-class01.github.io/LJY_emedis/" title="Open public data dashboard · LJY_emedis"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="Open public data dashboard · LJY_emedis" width="24" height="24"></a></small></td>
     </tr>
     <tr>
       <td width="150"><small>SK Innovation</small></td>
