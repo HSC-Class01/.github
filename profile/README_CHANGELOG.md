@@ -6,6 +6,84 @@
 
 각 기록에는 한국시간 기준 날짜, 대상, 변경 전후 내용, 원문, 변경 전 커밋 및 검증 결과를 남깁니다. 전체 변경 이력은 [README 커밋 기록](https://github.com/HSC-Class01/.github/commits/main/profile/README.md)에서도 확인할 수 있습니다.
 
+## 2026-12-08 · 공공데이터 대시보드 연결
+
+- 요청: 모나미·삼익제약 행의 공공데이터 대시보드 연결.
+- 대상 파일: `profile/README.md`의 한국어·영어 표.
+- 모나미(`mignon07`): 공공데이터 Dashboard의 ‘미등록’ / ‘Not listed’를 [LMY_ADR 대시보드](https://hsc-class01.github.io/LMY_ADR/) 배지로 교체.
+- 삼익제약(`yoochang07`): 공공데이터 Dashboard의 ‘미등록’ / ‘Not listed’를 [Yc_oldage 대시보드](https://hsc-class01.github.io/Yc_oldage/) 배지로 교체.
+- 저장소 이름 변경 반영: `https://github.com/HSC-Class01/Yc_aiagent` → `https://github.com/HSC-Class01/Yc_oldage` (한국어·영어 표의 공공데이터 Repository 셀).
+- 변경 범위: Dashboard 4개 셀 및 이름이 바뀐 Repository 2개 셀. 삭제 행 없음.
+- 배포 확인: [LMY_ADR 성공 실행](https://github.com/HSC-Class01/LMY_ADR/actions/runs/47732153625), [Yc_oldage 성공 실행](https://github.com/HSC-Class01/Yc_oldage/actions/runs/47728848598).
+- 보존 검증: 표 2개·전체 78행 유지, 나머지 셀·행·링크·이미지·크기 유지, 표 내부 빈 줄 0개. 배지 크기 24×24 유지.
+- 기록은 이 별도 파일에만 저장하며 조직 메인 README에 표시하지 않음.
+- 변경 전 커밋: `8226927b6bfdac1ee953a886c2d896263a8adba5`
+- [변경 전 README 전체 보기](https://github.com/HSC-Class01/.github/blob/8226927b6bfdac1ee953a886c2d896263a8adba5/profile/README.md)
+
+### 변경 전후 셀 원문
+
+#### mignon07 · 한국어
+
+변경 전:
+
+```html
+<td align="center"><small>미등록</small></td>
+```
+
+변경 후:
+
+```html
+<td align="center"><small><a href="https://hsc-class01.github.io/LMY_ADR/" title="공공 데이터 대시보드 열기 · LMY_ADR"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="공공 데이터 대시보드 열기 · LMY_ADR" width="24" height="24"></a></small></td>
+```
+
+#### yoochang07 · 한국어
+
+변경 전:
+
+```html
+<td align="center"><small><a href="https://github.com/HSC-Class01/Yc_aiagent" title="공공 데이터 저장소 열기 · Yc_aiagent"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="공공 데이터 저장소 열기 · Yc_aiagent" width="24" height="24"></a></small></td>
+<td align="center"><small>미등록</small></td>
+```
+
+변경 후:
+
+```html
+<td align="center"><small><a href="https://github.com/HSC-Class01/Yc_oldage" title="공공 데이터 저장소 열기 · Yc_oldage"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="공공 데이터 저장소 열기 · Yc_oldage" width="24" height="24"></a></small></td>
+<td align="center"><small><a href="https://hsc-class01.github.io/Yc_oldage/" title="공공 데이터 대시보드 열기 · Yc_oldage"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="공공 데이터 대시보드 열기 · Yc_oldage" width="24" height="24"></a></small></td>
+```
+
+#### mignon07 · English
+
+변경 전:
+
+```html
+<td align="center"><small>Not listed</small></td>
+```
+
+변경 후:
+
+```html
+<td align="center"><small><a href="https://hsc-class01.github.io/LMY_ADR/" title="Open public data dashboard · LMY_ADR"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="Open public data dashboard · LMY_ADR" width="24" height="24"></a></small></td>
+```
+
+#### yoochang07 · English
+
+변경 전:
+
+```html
+<td align="center"><small><a href="https://github.com/HSC-Class01/Yc_aiagent" title="Open public data repository · Yc_aiagent"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="Open public data repository · Yc_aiagent" width="24" height="24"></a></small></td>
+<td align="center"><small>Not listed</small></td>
+```
+
+변경 후:
+
+```html
+<td align="center"><small><a href="https://github.com/HSC-Class01/Yc_oldage" title="Open public data repository · Yc_oldage"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="Open public data repository · Yc_oldage" width="24" height="24"></a></small></td>
+<td align="center"><small><a href="https://hsc-class01.github.io/Yc_oldage/" title="Open public data dashboard · Yc_oldage"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="Open public data dashboard · Yc_oldage" width="24" height="24"></a></small></td>
+```
+
+---
+
 ## 2026-12-07 · 표 표시 복구 및 기록 비노출
 
 - 요청: 기록은 저장소의 별도 파일에 보관하고 조직 메인 README에는 표시하지 않음.
