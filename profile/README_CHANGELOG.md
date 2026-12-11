@@ -6,6 +6,61 @@
 
 각 기록에는 한국시간 기준 날짜, 대상, 변경 전후 내용, 원문, 변경 전 커밋 및 검증 결과를 남깁니다. 전체 변경 이력은 [README 커밋 기록](https://github.com/HSC-Class01/.github/commits/main/profile/README.md)에서도 확인할 수 있습니다.
 
+## 2026-12-11 · 조서현 패션 프로젝트 연결
+
+- 요청: 제공된 저장소와 대시보드를 조직 메인 README 표에 연결.
+- 작성자 확인: `JSH_Fashion_ai` README 제작자 ‘조서현’ 및 커밋 작성자 `jominy2025-creator` 확인. 대시보드 소스 `JSH_ai_Agency`도 같은 작성자의 프로젝트임을 확인.
+- 대상: 한국어·영어 표에서 `jominy2025-creator`(한섬 / Handsome) 행의 비어 있던 데이터명·Repository·Dashboard 셀.
+- 데이터명: 빈 칸 → ‘패션·코디 추천’ / ‘Fashion and outfit recommendations’.
+- Repository: 빈 칸 → https://github.com/HSC-Class01/JSH_Fashion_ai
+- Dashboard: 빈 칸 → https://hsc-class01.github.io/JSH_ai_Agency/
+- 사용자가 제공한 저장소·대시보드 조합을 그대로 연결하고, 대시보드 URL의 `utm_source=chatgpt.com` 추적 매개변수만 제외.
+- 배포 상태 참고: [2026-12-08 성공 실행](https://github.com/HSC-Class01/JSH_ai_Agency/actions/runs/48051550280) 이력 있음. [가장 최근 실행](https://github.com/HSC-Class01/JSH_ai_Agency/actions/runs/48054801208)은 `github-pages` 산출물을 찾지 못해 배포 단계에서 실패. 이번 작업은 README 링크 연결이며 대시보드 소스·배포 설정은 수정하지 않음. 현재 실행 환경의 공개 페이지 요청은 403으로 응답하여 화면 직접 확인은 완료하지 못함.
+- 보존 검증: 표 2개·전체 78행 유지, 해당 작성자의 셀 6개만 변경, 나머지 내용·기업/공공데이터 기존 링크·포트폴리오·열 너비 유지. 배지 24×24 유지, HTML 표 내부 빈 줄 0개.
+- 기록은 이 별도 파일에만 저장하며 메인 README에는 기록 본문이나 링크를 추가하지 않음.
+- 변경 전 커밋: `cc2fb2674b23a1fc797dcd96dde1883df5a6b5e4`
+- [변경 전 README 전체 보기](https://github.com/HSC-Class01/.github/blob/cc2fb2674b23a1fc797dcd96dde1883df5a6b5e4/profile/README.md)
+
+### 변경 전후 셀 원문
+
+#### jominy2025-creator · 한국어
+
+변경 전:
+
+```html
+<td width="150">&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+```
+
+변경 후:
+
+```html
+<td width="150" title="AI 패션 스타일링"><small><small>패션·코디 추천</small></small></td>
+<td align="center"><small><a href="https://github.com/HSC-Class01/JSH_Fashion_ai" title="프로젝트 저장소 열기 · JSH_Fashion_ai"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="프로젝트 저장소 열기 · JSH_Fashion_ai" width="24" height="24"></a></small></td>
+<td align="center"><small><a href="https://hsc-class01.github.io/JSH_ai_Agency/" title="프로젝트 대시보드 열기 · JSH_ai_Agency"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="프로젝트 대시보드 열기 · JSH_ai_Agency" width="24" height="24"></a></small></td>
+```
+
+#### jominy2025-creator · English
+
+변경 전:
+
+```html
+<td width="150">&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+```
+
+변경 후:
+
+```html
+<td width="150" title="AI fashion styling"><small><small>Fashion and outfit recommendations</small></small></td>
+<td align="center"><small><a href="https://github.com/HSC-Class01/JSH_Fashion_ai" title="Open project repository · JSH_Fashion_ai"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="Open project repository · JSH_Fashion_ai" width="24" height="24"></a></small></td>
+<td align="center"><small><a href="https://hsc-class01.github.io/JSH_ai_Agency/" title="Open project dashboard · JSH_ai_Agency"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="Open project dashboard · JSH_ai_Agency" width="24" height="24"></a></small></td>
+```
+
+---
+
 ## 2026-12-08 · 공공데이터 대시보드 연결
 
 - 요청: 모나미·삼익제약 행의 공공데이터 대시보드 연결.
