@@ -6,6 +6,49 @@
 
 각 기록에는 한국시간 기준 날짜, 대상, 변경 전후 내용, 원문, 변경 전 커밋 및 검증 결과를 남깁니다. 전체 변경 이력은 [README 커밋 기록](https://github.com/HSC-Class01/.github/commits/main/profile/README.md)에서도 확인할 수 있습니다.
 
+## 2026-12-11 · 이보나 예방접종 프로젝트 대시보드 연결
+
+- 요청: 제공된 대시보드 주소를 조직 메인 README 표에 연결.
+- 대상: 한국어·영어 표의 `bonai887-lab` 작성자 행, 공공데이터 프로젝트 `LBN_Vaccination-Coverage-Child-Mortality-Trend-Analysis-Agent`의 Dashboard 셀.
+- 변경 전: ‘미등록’ / ‘Not listed’.
+- 변경 후: [대시보드](https://hsc-class01.github.io/LBN_Vaccination-Coverage-Child-Mortality-Trend-Analysis-Agent/)를 기존과 같은 24×24 배지로 연결.
+- 보존 검증: 표 2개·전체 78행 유지. Dashboard 2개 셀만 수정하고 나머지 행·셀·링크·글자 크기·열 너비 유지. HTML 표 내부 빈 줄 0개.
+- 기록은 이 별도 파일에만 저장하며 메인 README에는 기록 본문이나 링크를 표시하지 않음.
+- 변경 전 커밋: `6a6359aa2e93aa7f2bd3aa9c509ac0137bd1a545`
+- [변경 전 README 전체 보기](https://github.com/HSC-Class01/.github/blob/6a6359aa2e93aa7f2bd3aa9c509ac0137bd1a545/profile/README.md)
+
+### 변경 전후 셀 원문
+
+#### 한국어
+
+변경 전:
+
+```html
+<td align="center"><small>미등록</small></td>
+```
+
+변경 후:
+
+```html
+<td align="center"><small><a href="https://hsc-class01.github.io/LBN_Vaccination-Coverage-Child-Mortality-Trend-Analysis-Agent/" title="공공 데이터 대시보드 열기 · LBN_Vaccination-Coverage-Child-Mortality-Trend-Analysis-Agent"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="공공 데이터 대시보드 열기 · LBN_Vaccination-Coverage-Child-Mortality-Trend-Analysis-Agent" width="24" height="24"></a></small></td>
+```
+
+#### English
+
+변경 전:
+
+```html
+<td align="center"><small>Not listed</small></td>
+```
+
+변경 후:
+
+```html
+<td align="center"><small><a href="https://hsc-class01.github.io/LBN_Vaccination-Coverage-Child-Mortality-Trend-Analysis-Agent/" title="Open public data dashboard · LBN_Vaccination-Coverage-Child-Mortality-Trend-Analysis-Agent"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="Open public data dashboard · LBN_Vaccination-Coverage-Child-Mortality-Trend-Analysis-Agent" width="24" height="24"></a></small></td>
+```
+
+---
+
 ## 2026-12-11 · 조서현 패션 프로젝트 연결
 
 - 요청: 제공된 저장소와 대시보드를 조직 메인 README 표에 연결.
