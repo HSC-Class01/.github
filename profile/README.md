@@ -75,7 +75,7 @@ HSC-Class01은 기업과 산업에 관한 데이터를 분석하고 프로젝트
       <td width="150"><small>SK이노베이션</small></td>
       <td align="center"><small><a href="https://github.com/HSC-Class01/JY_SKinno" title="Repository 열기"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="Repository 열기" width="24" height="24"></a></small></td>
       <td align="center"><small><a href="https://hsc-class01.github.io/JY_SKinno/" title="Dashboard 열기"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="Dashboard 열기" width="24" height="24"></a></small></td>
-      <td width="150" title="전국 대기질과 건강취약성"><small><small>전국 대기질과 건강취약성</small></small></td>
+      <td width="150" title="대기질과 건강취약성"><small><small>대기질과&nbsp;건강취약성</small></small></td>
       <td align="center"><small><a href="https://github.com/HSC-Class01/LJY_AirQuality" title="공공 데이터 저장소 열기 · LJY_AirQuality"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/repository-02.svg" alt="공공 데이터 저장소 열기 · LJY_AirQuality" width="24" height="24"></a></small></td>
       <td align="center"><small><a href="https://hsc-class01.github.io/LJY_AirQuality/" title="공공 데이터 대시보드 열기 · LJY_AirQuality"><img src="https://raw.githubusercontent.com/HSC-Class01/.github/main/profile/assets/link-badges/dashboard-06.svg" alt="공공 데이터 대시보드 열기 · LJY_AirQuality" width="24" height="24"></a></small></td>
     </tr>
